@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Detector | Image Intelligence</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="brand"><div class="logo">AI</div><span>AI Detector</span></div>
+  <nav>
+    <a class="active" href="#detect">⌗ &nbsp;AI Detection</a>
+    <a href="/about">About</a><a href="/how-it-works">How It Works</a><a href="/contact">Contact</a>
+  </nav>
+  <button class="theme" id="themeBtn" title="Toggle theme">☾</button>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">⚡ &nbsp;100% Free • No Signup • Instant Results</div>
+  <h1>Detect <span class="gradient">Fake &amp; AI Images</span> Instantly</h1>
+  <p class="subtitle">Upload any image and instantly detect AI-generated content, manipulated images and more with clear analysis.</p>
+  <div class="hero-line"></div>
+</section>
+
+<main class="workspace" id="detect">
+  <section class="panel">
+    <div class="section-head">
+      <!-- NAYA UPLOAD ICON -->
+      <div class="section-icon upload-icon">
+          <i data-lucide="cloud-upload"></i>
+      </div>
+      <div><h2>Upload Image</h2><p class="small">Drag &amp; drop or click to upload (JPG, PNG, WEBP)</p></div>
+    </div>
+    <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" hidden>
+    <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Upload image">
+      <!-- NAYA DROP ICON -->
+      <div class="upload-placeholder" id="placeholder">
+        <div class="drop-icon"><i data-lucide="image-plus"></i></div>
+        <strong>Drop your image here</strong>
+        <span>or click to browse files</span>
+      </div>
+      <div class="preview-wrap" id="previewWrap">
+        <img id="preview" alt="Uploaded image preview">
+        <button class="remove" id="removeBtn" type="button" title="Remove image">×</button>
+        <div class="loaded"><i></i>Image Loaded</div>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn" id="clearBtn">♜ &nbsp;Clear Image</button>
+      <button class="btn primary" id="analyzeBtn" disabled>▥ &nbsp;Start Analysis →</button>
+    </div>
+  </section>
+
+  <section class="panel result-panel">
+    <div class="result-top">
+      <div class="live-title"><span class="pulse-icon">⌁</span>Live Analysis</div>
+      <div class="live"><span class="live-dot"></span>LIVE</div>
+    </div>
+    <div class="progress-track" id="progressTrack"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="status" id="analysisStatus">Upload an image to begin analysis</div>
+
+    <div class="empty-state" id="emptyState">
+      <div><div class="big">⌁</div><strong>Waiting for an image</strong><p>Your uploaded image will remain visible on the left while its analysis appears here.</p></div>
+    </div>
+
+    <div class="result-card hidden" id="resultCard">
+      <div class="result-heading">
+        <div><span class="shield">♧</span><strong>Analysis Result</strong></div>
+        <span class="status-pill" id="resultPill">✓ AUTHENTIC</span>
+      </div>
+      <div class="result-content">
+        <div class="thumb-ring"><img id="resultThumb" alt="Analyzed image thumbnail"></div>
+        <div>
+          <div class="verdict" id="verdict">This is a <span class="green">Real Image</span></div>
+          <div class="conf-label">Confidence Score</div>
+          <div class="confidence" id="confidence">--%</div>
+          <div class="score-track"><div class="score-fill" id="scoreFill"></div></div>
+        </div>
+      </div>
+      <details class="details" open>
+        <summary>ⓘ &nbsp;Details</summary>
+        <div class="detail-row"><span>Type</span><b id="typeValue">Not analyzed</b></div>
+        <div class="detail-row"><span>Confidence</span><b id="confidenceValue">--</b></div>
+        <div class="detail-row"><span>Analysis Time</span><b id="timeValue">--</b></div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer id="about">
+  <div class="foot-brand"><div class="logo">AI</div>AI Detector</div>
+  <div class="foot-tech">Built with ♥ using Python, Flask, HTML, CSS &amp; JavaScript</div>
+  <div class="copyright">© 2026 AI Detector. All rights reserved.</div>
+</footer>
+</div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+<!-- LUCIDE ICONS SCRIPT -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>

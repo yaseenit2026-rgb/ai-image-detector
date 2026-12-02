@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works | AI Detector</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/how_it_works.css') }}">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/"><span class="shield">AI</span><b>AI Detector</b></a>
+      <nav>
+        <a href="/">AI Detection</a>
+        <a href="/about">About</a>
+        <a class="active" href="/how-it-works">How It Works</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <button class="theme" id="themeToggle" aria-label="Toggle theme">☾</button>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><span>✦</span> Simple • Fast • Reliable</div>
+        <div class="heading-wrap">
+          <span class="spark spark-left">〃</span>
+          <h1>How It <span>Works</span></h1>
+          <span class="spark spark-right">〃</span>
+        </div>
+        <p class="subtitle">Detect Fake &amp; AI-Generated Images in just a few simple steps</p>
+        <div class="title-underline"></div>
+      </section>
+
+      <section class="steps" aria-label="How the AI detector works">
+        <article class="step-card" onclick="showDetails('upload')">
+          <span class="step-number">Step 1</span>
+          <div class="illustration upload-art">
+            <div class="orbit"></div>
+            <svg viewBox="0 0 150 125" aria-hidden="true">
+              <path class="cloud" d="M39 86H111c17 0 25-12 25-25 0-13-10-23-23-24-5-20-21-31-39-27-14 3-23 14-25 27-16-1-28 10-28 25 0 14 8 24 18 24Z"/>
+              <path class="arrow" d="M75 104V53m-20 20 20-22 20 22"/>
+            </svg>
+          </div>
+          <h2>Upload Image</h2>
+          <p>Choose an image from your<br> device or drag &amp; drop it.</p>
+        </article>
+
+        <div class="step-arrow" aria-hidden="true">›</div>
+
+        <article class="step-card" onclick="showDetails('analysis')">
+          <span class="step-number">Step 2</span>
+          <div class="illustration brain-art">
+            <div class="orbit"></div>
+            <svg viewBox="0 0 150 125" aria-hidden="true">
+              <path class="brain-left" d="M73 25c-10-15-30-9-31 6-15-1-22 14-14 25-12 11-4 28 10 28 2 15 19 20 31 9 4-4 5-10 5-17V25Z"/>
+              <path class="brain-right" d="M77 25c10-15 30-9 31 6 15-1 22 14 14 25 12 11 4 28-10 28-2 15-19 20-31 9-4-4-5-10-5-17V25Z"/>
+              <path class="brain-line" d="M75 22v76M52 38l12 8-8 12 12 8-8 15M98 38l-12 8 8 12-12 8 8 15"/>
+              <text x="75" y="69" text-anchor="middle">AI</text>
+              <path class="node" d="M27 39h-9m12 26H14m20 26H20m103-52h9m-7 26h12m-24 26h13"/>
+              <circle cx="17" cy="39" r="3"/><circle cx="12" cy="65" r="3"/><circle cx="18" cy="91" r="3"/>
+              <circle cx="135" cy="39" r="3"/><circle cx="138" cy="65" r="3"/><circle cx="133" cy="91" r="3"/>
+            </svg>
+          </div>
+          <h2>AI Analysis</h2>
+          <p>Our advanced model<br> scans the image using<br> Deep Learning technology.</p>
+        </article>
+
+        <div class="step-arrow" aria-hidden="true">›</div>
+
+        <article class="step-card" onclick="showDetails('results')">
+          <span class="step-number">Step 3</span>
+          <div class="illustration result-art">
+            <div class="orbit"></div>
+            <svg viewBox="0 0 150 125" aria-hidden="true">
+              <path class="document" d="M43 15h48l24 24v65H43Z"/>
+              <path class="fold" d="M91 15v25h24"/>
+              <path class="doc-line" d="M57 54h43M57 69h43M57 84h29"/>
+              <circle class="check-circle" cx="108" cy="91" r="21"/>
+              <path class="check" d="m98 91 7 7 14-16"/>
+            </svg>
+          </div>
+          <h2>Get Results</h2>
+          <p>View the result with<br> confidence score and details.</p>
+        </article>
+
+        <div class="step-arrow" aria-hidden="true">›</div>
+
+        <article class="step-card" onclick="showDetails('informed')">
+          <span class="step-number">Step 4</span>
+          <div class="illustration shield-art">
+            <div class="orbit orbit-wide"></div>
+            <svg viewBox="0 0 150 125" aria-hidden="true">
+              <path class="shield-outer" d="M75 9 120 26v34c0 28-19 46-45 58C49 106 30 88 30 60V26L75 9Z"/>
+              <path class="shield-inner" d="M75 21 108 34v26c0 20-13 34-33 45C55 94 42 80 42 60V34l33-13Z"/>
+              <path class="shield-check" d="m57 64 13 13 26-29"/>
+            </svg>
+          </div>
+          <h2>Stay Informed</h2>
+          <p>Know if the image is Real<br> or AI-Generated.</p>
+        </article>
+      </section>
+
+      <section class="benefits" aria-label="Key benefits">
+        <div class="benefit">
+          <div class="benefit-icon">
+             <svg viewBox="0 0 24 24" fill="none" stroke="#00d9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div><h3>Lightning Fast</h3><p>Get results in seconds</p></div>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">
+             <svg viewBox="0 0 24 24" fill="none" stroke="#00d9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <div><h3>Highly Accurate</h3><p>Powered by advanced AI</p></div>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">
+             <svg viewBox="0 0 24 24" fill="none" stroke="#00d9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div><h3>Your Privacy Matters</h3><p>Your data is always safe</p></div>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">
+             <svg viewBox="0 0 24 24" fill="none" stroke="#00d9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div><h3>Easy to Use</h3><p>Simple &amp; intuitive interface</p></div>
+        </div>
+      </section>
+
+      <div class="bottom-cta">
+        <span class="cta-line"></span>
+        <a href="/" class="cta-button"><span>♛</span> Experience the power of AI with our Image Detector <b>➜</b></a>
+        <span class="cta-line"></span>
+      </div>
+    </main>
+
+    <!-- POPUP KA BOX (Yahan hai wo) -->
+    <div id="detailsModal" class="modal-overlay">
+      <div class="modal-box">
+        <span class="close-btn" onclick="closeDetails()">&times;</span>
+        <h2 id="modalTitle">Title</h2>
+        <p id="modalDesc">Description</p>
+      </div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='js/how_it_works.js') }}"></script>
+</body>
+</html>

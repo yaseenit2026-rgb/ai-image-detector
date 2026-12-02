@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | AI Detector</title>
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="page-shell">
+    
+    <!-- NAVBAR -->
+    <header class="topbar">
+      <a class="brand" href="/"><span class="shield">AI</span><b>AI Detector</b></a>
+      <nav>
+        <a href="/">AI Detection</a>
+        <a href="/about">About</a>
+        <a href="/how-it-works">How It Works</a>
+        <a class="active" href="/contact">Contact</a>
+      </nav>
+      <button class="theme" id="themeToggle" aria-label="Toggle theme">☾</button>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="intro">
+        <div class="eyebrow"><span>✦</span> We'd love to hear from you</div>
+        <div class="heading-wrap">
+          <h1>Get in <span>Touch</span></h1>
+        </div>
+        <p class="subtitle">Have a question or feedback? Drop us a message below.</p>
+        <div class="title-underline"></div>
+      </section>
+
+      <!-- CONTACT CONTAINER -->
+      <section class="contact-container">
+        
+        <!-- LEFT SIDE: CONTACT INFO CARD -->
+        <div class="contact-info-card">
+          <div class="contact-heading">
+              <i class="fa-solid fa-paper-plane heading-icon"></i>
+              <h2>Contact Information</h2>
+          </div>
+          <p class="contact-subtitle">Reach out to us through the following channels:</p>
+
+          <!-- Email -->
+          <div class="contact-item">
+              <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                  <h3>Email Address</h3>
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=poornimarana2004@gmail.com" target="_blank">poornimarana2004@gmail.com</a>
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Kumariaushika@gmail.com" target="_blank">Kumariaushika@gmail.com</a>
+              </div>
+          </div>
+
+          <!-- Contact Number (Click to Copy/Call) -->
+          <div class="contact-item">
+              <div class="contact-icon">
+                  <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                  <h3>Contact Number</h3>
+                  <a href="tel:+919896724399" onclick="copyNumber(this, event)" title="Click to Call or Copy">+91 9896724399</a>
+                  <a href="tel:+917876760131" onclick="copyNumber(this, event)" title="Click to Call or Copy">+91 7876760131</a>
+              </div>
+          </div>
+
+          <!-- Location (Pinjore & Baddi) -->
+          <div class="contact-item">
+              <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-details">
+                  <h3>Location</h3>
+                  <!-- Yahan 'search?q=' ka use kiya hai taaki sirf pin dikhe, rasta na bane -->
+                  <a href="https://www.google.com/maps/search/?api=1&query=Pinjore,+Haryana" target="_blank" class="location-link" title="Open in Google Maps">
+                      Pinjore, Haryana &amp; Baddi, Himachal
+                  </a>
+              </div>
+          </div>
+
+          <!-- Credit -->
+          <div class="project-credit">
+              Developed by <strong>Aushika &amp; Poornima</strong>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE: CONTACT FORM -->
+        <div class="contact-form-box">
+          <form action="/send-email" method="POST">
+            <div class="input-group">
+              <label>Your Name</label>
+              <input type="text" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="input-group">
+              <label>Your Email</label>
+              <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+              <label>Message</label>
+              <textarea rows="4" name="message" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message <i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+
+      </section>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='js/contact.js') }}"></script>
+</body>
+</html>

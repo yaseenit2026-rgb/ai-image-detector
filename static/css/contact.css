@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --text: #f4f8ff;
+  --muted: #a9bfdc;
+  --cyan: #00d9ff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(ellipse at 5% 48%,#005bff3b,transparent 34%),radial-gradient(ellipse at 96% 80%,#143aff40,transparent 32%),radial-gradient(ellipse at 50% 0%,#071b49,#020a20 55%,#010719);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.page-shell {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 5.2% 26px;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   NAVBAR (Font Size Bada Kar Diya Hai)
+   ========================================= */
+.topbar { 
+  min-height: 90px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 24px; 
+  border-bottom: 1px solid #2081ff30; 
+  margin-bottom: 40px; 
+}
+
+.brand { 
+  display: flex; 
+  align-items: center; 
+  gap: 17px; 
+  color: var(--text); 
+  text-decoration: none; 
+  font-size: 22px; 
+  white-space: nowrap; 
+}
+
+.shield { 
+  width: 62px; 
+  height: 62px; 
+  display: grid; 
+  place-items: center; 
+  color: #27eaff; 
+  font-size: 23px; 
+  font-weight: 900; 
+  border: 4px solid #00cfff; 
+  border-radius: 19px 19px 25px 25px; 
+  text-shadow: 0 0 12px #00dfff; 
+  box-shadow: 0 0 17px #00bfff, inset 0 0 13px #00bfff55; 
+}
+
+.topbar nav { 
+  display: flex; 
+  align-items: center; 
+  gap: 27px; 
+}
+
+/* Yahan font size 16px se badhakar 18px kar diya gaya hai */
+.topbar nav a { 
+  text-decoration: none; 
+  color: #e0ebff; 
+  padding: 14px 22px; 
+  border-radius: 17px; 
+  font-size: 16px; /* Bada font */
+  font-weight: 400; /* Thoda bold */
+  transition: .25s; 
+  border: 1px solid transparent; 
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.topbar nav a:hover { 
+  color: #54f0ff; 
+  background: #07315b; 
+  border-color: #008dff; 
+  transform: translateY(-3px); 
+  box-shadow: 0 0 17px #00aaff55; 
+}
+
+.topbar nav a.active { 
+  color: #47efff; 
+  border-color: #00dfff; 
+  background: linear-gradient(110deg, #06466b, #0b347a); 
+  box-shadow: 0 0 12px #00dfff, 0 0 28px #006dff66, inset 0 0 12px #00dfff33; 
+}
+
+.theme { 
+  width: 65px; 
+  height: 58px; 
+  border: 1px solid #4b4cff; 
+  border-radius: 20px; 
+  background: #091b46; 
+  color: white; 
+  font-size: 27px; 
+  cursor: pointer; 
+  transition: .25s; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.theme:hover { 
+  transform: rotate(-12deg) scale(1.08); 
+  color: #68efff; 
+  box-shadow: 0 0 22px #00bfff88; 
+  border-color: #00dfff; 
+}
+
+/* HERO */
+.intro { text-align: center; margin-bottom: 50px; margin-top: 20px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #155c7a; background: #07304a88; color: #7ceaff; padding: 6px 16px; border-radius: 30px; font-size: 14px; margin-bottom: 15px; }
+.heading-wrap h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 900; letter-spacing: -1.5px; }
+.heading-wrap h1 span { background: linear-gradient(90deg, #00eaff, #527dff); background-clip: text; color: transparent; }
+.subtitle { color: var(--muted); font-size: 18px; margin-top: 10px; }
+.title-underline { width: 120px; height: 3px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); margin: 15px auto 0; box-shadow: 0 0 10px var(--cyan); }
+
+/* =========================================
+   CONTACT GRID (DONO SIDE BARABAR)
+   ========================================= */
+.contact-container { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 40px; 
+  align-items: stretch; 
+}
+
+/* =========================================
+   LEFT SIDE: CONTACT INFO CARD (Royal Font)
+   ========================================= */
+.contact-info-card {
+    width: 100%;
+    padding: 40px 35px;
+    background: linear-gradient(135deg, #06275c, #031b43, #061d49);
+    border: 1.5px solid #087dff;
+    border-radius: 25px;
+    box-shadow: 0 0 12px rgba(0, 132, 255, 0.35), inset 0 0 20px rgba(0, 100, 255, 0.08);
+    color: white;
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    
+    /* Royal Font Applied */
+    font-family: 'Georgia', 'Times New Roman', serif !important; 
+    letter-spacing: 0.5px;
+}
+
+.contact-info-card:hover {
+    box-shadow: 0 0 20px rgba(0, 145, 255, 0.5), 0 0 40px rgba(0, 145, 255, 0.2);
+}
+
+.contact-heading { display: flex; align-items: center; gap: 22px; margin-bottom: 15px; }
+.contact-heading h2 { color: #ffffff; font-size: 28px; font-weight: 700; }
+.heading-icon { color: #16dfff; font-size: 35px; filter: drop-shadow(0 0 10px #00bfff); }
+.contact-subtitle { color: #dceaff; font-size: 17px; margin-bottom: 30px; }
+
+.contact-item { display: flex; align-items: center; gap: 25px; padding: 20px 0; border-bottom: 1px solid rgba(0, 145, 255, 0.25); }
+
+.contact-icon {
+    width: 75px; height: 75px; min-width: 75px;
+    border: 2px solid #008cff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #13dfff; font-size: 28px;
+    background: rgba(0, 100, 255, 0.08);
+    box-shadow: 0 0 12px rgba(0, 145, 255, 0.4);
+    transition: all 0.35s ease;
+}
+
+.contact-icon:hover {
+    transform: scale(1.1);
+    color: #ffffff;
+    background: #008cff;
+    box-shadow: 0 0 15px #00bfff, 0 0 30px #008cff, 0 0 45px rgba(0, 145, 255, 0.7);
+}
+
+.contact-details { display: flex; flex-direction: column; gap: 6px; }
+.contact-details h3 { color: #ffffff; font-size: 20px; font-weight: 700; margin: 0 0 5px 0; }
+.contact-details a, .contact-details span { color: #12dfff; font-size: 16px; font-weight: 500; text-decoration: none; transition: 0.3s ease; overflow-wrap: anywhere; }
+.contact-details a:hover { color: #ffffff; text-shadow: 0 0 8px #00cfff, 0 0 18px #008cff; }
+.contact-item:last-of-type { border-bottom: none; }
+
+.project-credit { margin-top: 25px; padding-top: 18px; border-top: 1px solid rgba(0, 145, 255, 0.25); color: #b9d7ff; font-size: 15px; text-align: center; }
+.project-credit strong { color: #12dfff; }
+
+/* =========================================
+   RIGHT SIDE: CONTACT FORM (Royal Font Match)
+   ========================================= */
+.contact-form-box { 
+  background: #030f26; 
+  padding: 40px 35px; 
+  border-radius: 25px; 
+  border: 1px solid #1d517d; 
+  box-shadow: 0 0 20px rgba(0, 145, 255, 0.15); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  height: 100%;
+  
+  /* Form ka font left side se match kiya */
+  font-family: 'Georgia', 'Times New Roman', serif !important; 
+  letter-spacing: 0.5px;
+}
+
+.input-group { margin-bottom: 22px; }
+.input-group label { display: block; margin-bottom: 8px; font-size: 17px; color: #dce9ff; font-weight: 600; }
+.input-group input, .input-group textarea { width: 100%; padding: 16px; background: #06142d; border: 1px solid #1764a5; border-radius: 12px; color: #fff; font-family: inherit; font-size: 16px; outline: none; transition: 0.3s; }
+.input-group input:focus, .input-group textarea:focus { border-color: var(--cyan); box-shadow: 0 0 12px rgba(0, 217, 255, 0.3); }
+
+.submit-btn { width: 100%; padding: 16px; background: linear-gradient(90deg, #00c9ef, #087bff); border: none; border-radius: 12px; color: #fff; font-size: 18px; font-weight: 700; cursor: pointer; transition: 0.3s; display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 10px; letter-spacing: 1px; }
+.submit-btn:hover { transform: translateY(-3px); box-shadow: 0 0 20px #00d9ff88; }
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 950px) {
+  .contact-container { grid-template-columns: 1fr; } 
+  .topbar nav { gap: 5px; }
+  .topbar nav a { padding: 12px 15px; font-size: 15px; } /* Mobile font */
+}
+
+@media (max-width: 600px) {
+  .topbar { flex-wrap: wrap; padding-top: 15px; }
+  .topbar nav { order: 3; width: 100%; justify-content: space-between; overflow-x: auto; margin-top: 10px; }
+  .theme { margin-left: auto; }
+  .contact-info-card { padding: 25px 18px; }
+  .contact-heading h2 { font-size: 21px; }
+  .contact-item { gap: 18px; }
+  .contact-icon { width: 60px; height: 60px; min-width: 60px; font-size: 22px; }
+  .contact-details h3 { font-size: 18px; }
+  .contact-details a, .contact-details span { font-size: 14px; }
+  .contact-form-box { padding: 25px 20px; }
+}
+/* =========================================
+   LOCATION LINK HOVER EFFECT
+   ========================================= */
+
+.contact-details a.location-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: #12dfff; /* Ye color pehle se aapke links ka hai */
+}
+
+.contact-details a.location-link::after {
+    content: "↗"; 
+    font-size: 14px;
+    opacity: 0;
+    transform: translate(-5px, 5px);
+    transition: all 0.3s ease;
+    color: #00f0a0; 
+}
+
+.contact-details a.location-link:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #00cfff, 0 0 18px #008cff;
+    transform: translateX(4px); 
+}
+
+.contact-details a.location-link:hover::after {
+    opacity: 1;
+    transform: translate(0, 0); 
+    color: #00cfff;
+}

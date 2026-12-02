@@ -1,0 +1,565 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --bg: #020b20;
+  --text: #f4f8ff;
+  --muted: #a9bfdc;
+  --cyan: #00d9ff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(ellipse at 5% 48%,#005bff3b,transparent 34%),radial-gradient(ellipse at 96% 80%,#143aff40,transparent 32%),radial-gradient(ellipse at 50% 0%,#071b49,#020a20 55%,#010719);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: filter 0.3s ease;
+}
+
+body.soft-mode {
+  background: linear-gradient(140deg, #0d1d3b, #102b50) !important;
+}
+
+.page-shell {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 5.2% 26px;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   NAYA NAVBAR (Bilkul About page jaisa)
+   ========================================= */
+.topbar {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #2081ff30;
+  margin-bottom: 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 22px;
+  white-space: nowrap;
+}
+
+.shield {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  color: #27eaff;
+  font-size: 23px;
+  font-weight: 900;
+  border: 4px solid #00cfff;
+  border-radius: 19px 19px 25px 25px;
+  text-shadow: 0 0 12px #00dfff;
+  box-shadow: 0 0 17px #00bfff, inset 0 0 13px #00bfff55;
+}
+
+.topbar nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.topbar nav a {
+  text-decoration: none;
+  color: #e0ebff;
+  padding: 14px 22px;
+  border-radius: 17px;
+  font-size: 16px;
+  transition: .25s;
+  border: 1px solid transparent;
+}
+
+.topbar nav a:hover {
+  color: #54f0ff;
+  background: #07315b;
+  border-color: #008dff;
+  transform: translateY(-3px);
+  box-shadow: 0 0 17px #00aaff55;
+}
+
+.topbar nav a.active {
+  color: #47efff;
+  border-color: #00dfff;
+  background: linear-gradient(110deg, #06466b, #0b347a);
+  box-shadow: 0 0 12px #00dfff, 0 0 28px #006dff66, inset 0 0 12px #00dfff33;
+}
+
+.theme {
+  width: 65px;
+  height: 58px;
+  border: 1px solid #4b4cff;
+  border-radius: 20px;
+  background: #091b46;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+  transition: .25s;
+  box-shadow: 0 0 15px #3c45ff33;
+}
+
+.theme:hover {
+  transform: rotate(-12deg) scale(1.08);
+  color: #68efff;
+  box-shadow: 0 0 22px #00bfff88;
+  border-color: #00dfff;
+}
+
+/* =========================================
+   INTRO SECTION
+   ========================================= */
+.intro { text-align: center; margin-bottom: 50px; }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #155c7a;
+  background: #07304a88;
+  color: #7ceaff;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.heading-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.heading-wrap h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.heading-wrap h1 span {
+  background: linear-gradient(90deg, #00eaff, #527dff);
+  background-clip: text;
+  color: transparent;
+}
+
+.spark { font-size: 30px; color: var(--cyan); opacity: 0.5; }
+
+.subtitle {
+  color: var(--muted);
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.title-underline {
+  width: 120px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  margin: 15px auto 0;
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+/* =========================================
+   STEPS SECTION
+   ========================================= */
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 60px;
+}
+
+.step-card {
+  flex: 1;
+  background: linear-gradient(145deg, #061c3d, #030f26);
+  border: 1px solid #1764a5;
+  border-radius: 20px;
+  padding: 25px 20px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 20px #007bff15;
+  transition: 0.3s;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+  box-shadow: 0 0 25px #00d9ff33;
+}
+
+.step-number {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0b1a39;
+  border: 1px solid #1764a5;
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.illustration {
+  height: 120px;
+  margin-bottom: 15px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration svg { width: 100px; height: 100px; z-index: 2; }
+
+.step-card h2 { font-size: 18px; margin-bottom: 8px; }
+.step-card p { font-size: 13px; color: var(--muted); line-height: 1.4; }
+.step-arrow { font-size: 40px; color: #1764a5; margin-bottom: 20px; }
+
+/* SVG Art Colors */
+.orbit {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  border: 1px dashed #00d9ff44;
+  border-radius: 50%;
+  animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate { 100% { transform: rotate(360deg); } }
+
+.upload-art .cloud { fill: #071a38; stroke: var(--cyan); stroke-width: 3; }
+.upload-art .arrow { fill: none; stroke: var(--cyan); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.brain-art .brain-left, .brain-art .brain-right { fill: #071a38; stroke: var(--cyan); stroke-width: 3; }
+.brain-art .brain-line { fill: none; stroke: #008dff; stroke-width: 2; }
+.brain-art text { fill: var(--cyan); font-weight: 900; font-size: 16px; }
+.brain-art .node, .brain-art circle { stroke: #008dff; fill: #020b20; }
+.result-art .document, .result-art .fold { fill: #071a38; stroke: var(--cyan); stroke-width: 3; }
+.result-art .doc-line { stroke: #008dff; stroke-width: 3; stroke-linecap: round; }
+.result-art .check-circle { fill: #00482d; stroke: #00f0a0; stroke-width: 3; }
+.result-art .check { fill: none; stroke: #00f0a0; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.shield-art .shield-outer { fill: #071a38; stroke: var(--cyan); stroke-width: 3; }
+.shield-art .shield-inner { fill: #0b1a39; stroke: #008dff; stroke-width: 2; }
+.shield-art .shield-check { fill: none; stroke: var(--cyan); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+
+/* =========================================
+   BENEFITS SECTION
+   ========================================= */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #06142d;
+  border: 1px solid #173454;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.benefit-icon {
+  font-size: 24px;
+  color: var(--cyan);
+  background: #071a38;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  border: 1px solid #1764a5;
+}
+
+.benefit h3 { font-size: 14px; margin-bottom: 3px; }
+.benefit p { font-size: 12px; color: var(--muted); }
+
+/* =========================================
+   CTA BUTTON
+   ========================================= */
+.bottom-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.cta-line {
+  height: 1px;
+  width: 100px;
+  background: linear-gradient(90deg, transparent, #1764a5, transparent);
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: 1px solid var(--cyan);
+  background: linear-gradient(90deg, #00c9ef22, #087bff22);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  background: var(--cyan);
+  color: #000;
+  box-shadow: 0 0 20px var(--cyan);
+}
+
+.cta-button b { font-size: 18px; }
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 900px) {
+  .steps { flex-direction: column; }
+  .step-arrow { transform: rotate(90deg); margin: 10px 0; }
+  .benefits { grid-template-columns: repeat(2, 1fr); }
+  .topbar nav { gap: 5px; }
+  .topbar nav a { padding: 10px 12px; font-size: 14px; }
+}
+
+@media (max-width: 600px) {
+  .topbar { flex-wrap: wrap; padding-top: 15px; }
+  .topbar nav { order: 3; width: 100%; justify-content: space-between; overflow-x: auto; margin-top: 10px; }
+  .theme { margin-left: auto; }
+  .benefits { grid-template-columns: 1fr; }
+  .heading-wrap h1 { font-size: 32px; }
+}
+/* =========================================
+   NEW ICONS & BENEFITS FIX
+   ========================================= */
+
+/* SVG Container ko center karein */
+.illustration { 
+  height: 130px; 
+  margin-bottom: 20px; 
+  position: relative; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+}
+.illustration svg { 
+  width: 90px; 
+  height: 90px; 
+  z-index: 2; 
+  filter: drop-shadow(0 0 12px rgba(0, 217, 255, 0.4)); /* Neon Glow */
+}
+
+/* Benefits Grid Fix (Taaki stretch na ho) */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Charo barabar honge */
+  gap: 20px;
+  margin-bottom: 50px;
+  align-items: stretch;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(6, 20, 45, 0.8); /* Glass look */
+  border: 1px solid #173454;
+  border-radius: 15px;
+  padding: 18px 20px;
+  transition: 0.3s ease;
+}
+
+.benefit:hover {
+  border-color: #00d9ff;
+  box-shadow: 0 0 15px rgba(0, 217, 255, 0.2);
+}
+
+/* Naye SVG Icons ka box */
+.benefit-icon {
+  flex-shrink: 0; /* Text badhne par icon sikurega nahi */
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #071a38;
+  border-radius: 12px;
+  border: 1px solid #1764a5;
+}
+
+.benefit-icon svg {
+  width: 24px;
+  height: 24px;
+  filter: drop-shadow(0 0 6px #00d9ff);
+}
+
+.benefit h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+  color: #fff;
+  white-space: nowrap; /* Text ko todne se rokega */
+}
+
+.benefit p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Mobile ke liye fix */
+@media (max-width: 900px) {
+  .benefits { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .benefits { grid-template-columns: 1fr; }
+}
+/* =========================================
+   HOVER GLOW EFFECTS (Cards & Icons)
+   ========================================= */
+
+/* 1. Step Cards par Hover (Glass Glow) */
+.step-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-8px) scale(1.02); /* Thoda upar uthega */
+  border-color: #00d9ff; /* Border bright cyan hoga */
+  /* Ye shadow exactly "Experience..." wale button jaisi glow degi */
+  box-shadow: 0 0 25px rgba(0, 217, 255, 0.6), 
+              0 0 50px rgba(0, 217, 255, 0.2), 
+              inset 0 0 15px rgba(0, 217, 255, 0.2);
+}
+
+/* 2. Icons par Hover (Sirf Icon chamkega) */
+.illustration svg {
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.step-card:hover .illustration svg {
+  /* Icon ki glow badh jayegi aur thoda bada hoga */
+  filter: drop-shadow(0 0 20px rgba(0, 217, 255, 0.9)) drop-shadow(0 0 30px rgba(135, 87, 255, 0.6));
+  transform: scale(1.1);
+}
+
+/* 3. Neeche wale Benefits boxes par Hover */
+.benefit {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.benefit:hover {
+  transform: translateY(-3px);
+  border-color: #00d9ff;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.4), 
+              inset 0 0 10px rgba(0, 217, 255, 0.1);
+}
+
+/* Benefit ke andar wale icon par Hover */
+.benefit-icon svg {
+  transition: filter 0.3s ease;
+}
+
+.benefit:hover .benefit-icon svg {
+  filter: drop-shadow(0 0 12px rgba(0, 217, 255, 0.9));
+}
+/* =========================================
+   POPUP / MODAL DESIGN & ICONS FIX
+   ========================================= */
+
+/* Popup Background */
+.modal-overlay {
+  display: none; 
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(2, 11, 32, 0.85); 
+  backdrop-filter: blur(8px); 
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+  display: flex;
+  opacity: 1;
+}
+
+/* Popup Box */
+.modal-box {
+  background: linear-gradient(145deg, #061c3d, #030f26);
+  border: 1px solid #00d9ff;
+  border-radius: 20px;
+  padding: 30px 40px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.4), inset 0 0 20px rgba(0, 217, 255, 0.1);
+  transform: translateY(20px);
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.active .modal-box {
+  transform: translateY(0);
+}
+
+.modal-box h2 {
+  color: #00d9ff;
+  margin-bottom: 15px;
+  font-size: 24px;
+  text-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
+}
+
+.modal-box p {
+  color: #b5cbed;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  color: #b5cbed;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  color: #ff638c; 
+  transform: scale(1.1);
+}
+
+/* Cards par click effect */
+.step-card {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.step-card:active {
+  transform: scale(0.97); 
+}
+
+
+
